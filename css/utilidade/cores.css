@@ -1,0 +1,81 @@
+:root {
+  --cor-12: #000000;
+  --cor-11: #141414;
+  --cor-10: #212121;
+  --cor-09: #272727;
+  --cor-08: #464646;
+  --cor-07: #606060;
+  --cor-06: #7d7d7d;
+  --cor-05: #949494;
+  --cor-04: #aeaeae;
+  --cor-03: #c8c8c8;
+  --cor-02: #e0e0e0;
+  --cor-01: #f7f7f7;
+  --cor-00: #ffffff;
+
+  --cor-p5: #331f01;
+  --cor-p4: #714a03;
+  --cor-p3: #a66f00;
+  --cor-p2: #e7a50c;
+  --cor-p1: #ffbb00;
+}
+
+.cor-12 {
+  color: var(--cor-12);
+}
+.cor-11 {
+  color: var(--cor-11);
+}
+.cor-10 {
+  color: var(--cor-10);
+}
+.cor-09 {
+  color: var(--cor-09);
+}
+.cor-08 {
+  color: var(--cor-08);
+}
+.cor-07 {
+  color: var(--cor-07);
+}
+.cor-06 {
+  color: var(--cor-06);
+}
+.cor-05 {
+  color: var(--cor-05);
+}
+.cor-04 {
+  color: var(--cor-04);
+}
+.cor-03 {
+  color: var(--cor-03);
+}
+.cor-02 {
+  color: var(--cor-02);
+}
+.cor-01 {
+  color: var(--cor-01);
+}
+.cor-00 {
+  color: var(--cor-00);
+}
+
+.cor-p5 {
+  color: var(--cor-p5);
+}
+.cor-p4 {
+  color: var(--cor-p4);
+}
+.cor-p3 {
+  color: var(--cor-p3);
+}
+.cor-p2 {
+  color: var(--cor-p2);
+}
+.cor-p1 {
+  color: var(--cor-p1);
+}
+
+.bg-black {
+  background: var(--cor-12);
+}
